@@ -6,7 +6,7 @@
 
 ## English
 
-Four mods I use every day to work with Claude Code. They are part of the workspace I built around [Personal OS](https://github.com/pereztierradaniel-code/personal-os).
+Four mods I use every day to work with Claude Code. They are part of the workspace I built around [Atlas](https://github.com/pereztierradaniel-code/atlas).
 
 | Mod | What it does | Tests |
 |---|---|---|
@@ -30,7 +30,7 @@ The messages are in Spanish. The Telegram approvals in guardian use scripts from
 
 ## Español
 
-Cuatro mods que uso cada día para trabajar con Claude Code. Son parte del espacio de trabajo que monté alrededor de [Personal OS](https://github.com/pereztierradaniel-code/personal-os).
+Cuatro mods que uso cada día para trabajar con Claude Code. Son parte del espacio de trabajo que monté alrededor de [Atlas](https://github.com/pereztierradaniel-code/atlas).
 
 | Mod | Qué hace | Pruebas |
 |---|---|---|
