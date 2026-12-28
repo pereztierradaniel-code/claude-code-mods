@@ -1,0 +1,5 @@
+{
+  "name": "enrutador-modelos",
+  "version": "0.2.0",
+  "description": "Manda cada subagente al modelo más barato adecuado: reglas rápidas y, si no, Haiku clasifica. Nunca sube del padre ni elige fable; anima a delegar y guarda estadísticas para el panel."
+}

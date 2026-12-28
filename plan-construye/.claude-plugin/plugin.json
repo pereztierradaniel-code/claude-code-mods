@@ -1,0 +1,6 @@
+{
+  "name": "plan-construye",
+  "version": "0.1.0",
+  "description": "Un planificador (Opus) y un constructor (Sonnet) que se pasan el trabajo solos, con tu aprobación del plan y revisión hasta 3 rondas.",
+  "types": "./types/index.d.ts"
+}

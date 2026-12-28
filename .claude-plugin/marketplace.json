@@ -1,0 +1,10 @@
+{
+  "name": "mis-mods",
+  "owner": { "name": "Dani" },
+  "plugins": [
+    { "name": "enrutador-modelos", "source": "./enrutador-modelos" },
+    { "name": "plan-construye", "source": "./plan-construye" },
+    { "name": "panel-agentes", "source": "./panel-agentes" },
+    { "name": "guardian", "source": "./guardian" }
+  ]
+}

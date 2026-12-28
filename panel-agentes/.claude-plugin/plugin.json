@@ -1,0 +1,6 @@
+{
+  "name": "panel-agentes",
+  "version": "0.1.0",
+  "description": "Panel junto al chat con lo que hace cada agente de Claude: estado, modelo, coste, ahorro y última herramienta.",
+  "types": "./types/index.d.ts"
+}

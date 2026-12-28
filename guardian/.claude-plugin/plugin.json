@@ -1,0 +1,6 @@
+{
+  "name": "guardian",
+  "version": "0.1.1",
+  "author": { "name": "Dani" },
+  "description": "Guardián: bloquea claves y archivos de secretos, tapa claves en las salidas, pide confirmación en comandos peligrosos y avisa del uso del plan, siempre con una explicación sencilla."
+}
