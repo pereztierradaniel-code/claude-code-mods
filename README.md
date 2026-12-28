@@ -10,7 +10,7 @@ Four mods I use every day to work with Claude Code. They are part of the workspa
 
 | Mod | What it does | Tests |
 |---|---|---|
-| **guardian** | Blocks commands that would read or show API keys, hides keys in the output and asks before anything destructive, explaining it in plain language | 33 |
+| **guardian** | Blocks commands that would read or show API keys, hides keys in the output and asks before anything destructive, in plain language | 33 |
 | **enrutador-modelos** (model router) | Sends each subagent to the cheapest model that can do the job. It never picks a more expensive one | 15 |
 | **panel-agentes** (agent panel) | A panel next to the chat with each agent's status, model, cost and last tool | 8 |
 | **plan-construye** (plan and build) | One model plans, I approve, another one builds and the first one reviews, for up to 3 rounds | 5 |
@@ -34,7 +34,7 @@ Cuatro mods que uso cada día para trabajar con Claude Code. Son parte del espac
 
 | Mod | Qué hace | Pruebas |
 |---|---|---|
-| **guardian** | Bloquea los comandos que leerían o enseñarían claves, las tapa en las salidas y pregunta antes de algo destructivo, explicándolo en lenguaje sencillo | 33 |
+| **guardian** | Bloquea los comandos que leerían o enseñarían claves, las tapa en las salidas y pregunta antes de algo destructivo, con palabras sencillas | 33 |
 | **enrutador-modelos** | Manda cada subagente al modelo más barato que pueda hacer el trabajo. Nunca elige uno más caro | 15 |
 | **panel-agentes** | Un panel junto al chat con el estado, el modelo, el coste y la última herramienta de cada agente | 8 |
 | **plan-construye** | Un modelo planifica, yo apruebo, otro construye y el primero revisa, hasta 3 rondas | 5 |
